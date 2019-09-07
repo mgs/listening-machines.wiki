@@ -21,3 +21,5 @@ Library Resources
 Interesting Places
 
 [Steinhardt's Music Audio Research Laboratory](https://research.steinhardt.nyu.edu/marl/)
+
+[NYU Music Experience LAB](https://musedlab.org)
