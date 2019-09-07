@@ -13,7 +13,9 @@ OpenFrameworks Resources
 [Goldsmith's Introduction to OpenFrameworks](http://doc.gold.ac.uk/CreativeComputing/creativecomputation/?page_id=760)
 
 Library Resources
+
 [Essentia Documentation](https://essentia.upf.edu/)
+
 [Librosa Documentation](https://librosa.github.io/librosa/)
 
 Interesting Places
